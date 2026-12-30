@@ -5,6 +5,7 @@
   "name": "Fabled",
   "description": "A no-code narrative and adventure creation framework for Minecraft.",
   "environment": "*",
+  "mixins": ["fabled.mixins.json"],
   "entrypoints": {
     "main": ["dev.fabled.Fabled"],
     "client": ["dev.fabled.client.FabledClient"]

@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.fabled.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["VillagerSpeechMixin", "MerchantSpeechMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "categories": {
+    "greeting": [
+      "speech.fabled.villager.greeting.1",
+      "speech.fabled.villager.greeting.2",
+      "speech.fabled.villager.greeting.3",
+      "speech.fabled.villager.greeting.4",
+      "speech.fabled.villager.greeting.5"
+    ],
+    "trade_invitation": [
+      "speech.fabled.villager.trade_invitation.1",
+      "speech.fabled.villager.trade_invitation.2",
+      "speech.fabled.villager.trade_invitation.3",
+      "speech.fabled.villager.trade_invitation.4",
+      "speech.fabled.villager.trade_invitation.5"
+    ],
+    "trading": [
+      "speech.fabled.villager.trading.1",
+      "speech.fabled.villager.trading.2",
+      "speech.fabled.villager.trading.3",
+      "speech.fabled.villager.trading.4",
+      "speech.fabled.villager.trading.5"
+    ],
+    "successful_trade": [
+      "speech.fabled.villager.successful_trade.1",
+      "speech.fabled.villager.successful_trade.2",
+      "speech.fabled.villager.successful_trade.3",
+      "speech.fabled.villager.successful_trade.4",
+      "speech.fabled.villager.successful_trade.5"
+    ],
+    "unavailable_trade": [
+      "speech.fabled.villager.unavailable_trade.1",
+      "speech.fabled.villager.unavailable_trade.2",
+      "speech.fabled.villager.unavailable_trade.3",
+      "speech.fabled.villager.unavailable_trade.4",
+      "speech.fabled.villager.unavailable_trade.5"
+    ],
+    "working": [
+      "speech.fabled.villager.working.1",
+      "speech.fabled.villager.working.2",
+      "speech.fabled.villager.working.3",
+      "speech.fabled.villager.working.4",
+      "speech.fabled.villager.working.5"
+    ],
+    "wandering": [
+      "speech.fabled.villager.wandering.1",
+      "speech.fabled.villager.wandering.2",
+      "speech.fabled.villager.wandering.3",
+      "speech.fabled.villager.wandering.4",
+      "speech.fabled.villager.wandering.5"
+    ],
+    "socializing": [
+      "speech.fabled.villager.socializing.1",
+      "speech.fabled.villager.socializing.2",
+      "speech.fabled.villager.socializing.3",
+      "speech.fabled.villager.socializing.4",
+      "speech.fabled.villager.socializing.5"
+    ],
+    "bedtime": [
+      "speech.fabled.villager.bedtime.1",
+      "speech.fabled.villager.bedtime.2",
+      "speech.fabled.villager.bedtime.3",
+      "speech.fabled.villager.bedtime.4",
+      "speech.fabled.villager.bedtime.5"
+    ],
+    "danger": [
+      "speech.fabled.villager.danger.1",
+      "speech.fabled.villager.danger.2",
+      "speech.fabled.villager.danger.3",
+      "speech.fabled.villager.danger.4",
+      "speech.fabled.villager.danger.5"
+    ]
+  }
+}

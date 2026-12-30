@@ -1,10 +1,13 @@
 package dev.fabled.client;
 
 import net.fabricmc.api.ClientModInitializer;
+import dev.fabled.client.speech.SpeechBubbles;
+import dev.fabled.client.customization.FabledCustomization;
 
 public final class FabledClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
-        // Register client input and screens here as dialogue features are implemented.
+        FabledCustomization.initialize();
+        SpeechBubbles.initialize();
     }
 }
